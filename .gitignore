@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Chroma DB (VERY IMPORTANT for your RAG project)
+chroma_db/
+vector store/
+temp/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
